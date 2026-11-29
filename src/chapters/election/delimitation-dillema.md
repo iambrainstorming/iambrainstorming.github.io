@@ -2,7 +2,7 @@
 
 Date: 28-11-2026
 
-As India braces for the post-2026 Delimitation exercise, a massive political and financial shift is underway. Proposals to increase the number of Lok Sabha seats from 543 to over 800 aim to align parliamentary representation with the country’s booming population. However, this expansion comes with a staggering price tag. With the fully loaded annual cost of a single Member of Parliament (MP) estimated between ₹2 crore and ₹5 crore, adding hundreds of new seats could cost taxpayers thousands of crores annually. 
+As India braces for the post-2026 Delimitation exercise, a massive political and financial shift is underway. Proposals to increase the number of Lok Sabha seats from 543 to over 815 aim to align parliamentary representation with the country’s booming population. However, this expansion comes with a staggering price tag. With the fully loaded annual cost of a single Member of Parliament (MP) estimated between ₹2 crore and ₹5 crore, adding hundreds of new seats could cost taxpayers thousands of crores annually. 
 
 Critics rightfully ask: *Is this a wise use of public money, or just an expensive expansion of political privilege?* 
 
@@ -50,6 +50,18 @@ To prevent human bias in the drawing of lines, delimitation must be guided by op
 If the government is going to ask the taxpayer to foot the bill for a larger Parliament, it must guarantee that the expansion results in a higher quality of representation. 
 
 Pairing delimitation with alternative voting systems and anti-gerrymandering safeguards transforms the exercise from a mere political headcount into a genuine democratic upgrade. In newly redrawn constituencies, these systems would ensure that MPs are elected with broad, majority-level consensus. It would open the doors for experts, social workers, and diverse community leaders to enter Parliament as independents, breaking the monopoly of entrenched party machines and ensuring that local, human-centric issues are addressed by representatives who actually have to compete for every voter's approval.
+
+### The Illusion of Scale: More Representatives Do Not Mean More Democracy
+
+There is a fundamental fallacy in assuming that simply increasing the number of elected officials automatically translates to a healthier democracy. The harsh reality of the Indian Parliament is that 815 MPs will do exactly what 543 MPs currently do: follow the dictates of the party high command. 
+
+Under the current system, individual MPs possess virtually no independent voice. Bound by strict party whips and the threat of disqualification, they are reduced to mere voting machines—effectively slaves to the party rather than independent representatives of their constituents or the nation. The data speaks for itself: more than half of the current Members of Parliament rarely, if ever, open their mouths to speak, ask questions, or participate in debates during parliamentary sessions. They are present in name, but absent in function. 
+
+If this is the baseline, one must ask: what exactly will these additional 300+ MPs do? Under the First-Past-The-Post system, they will simply add to the crowd, rubber-stamping party directives and further inflating the size of a legislature that already struggles with meaningful deliberation. 
+
+This is precisely why delimitation must be paired with voting reforms like Approval or STAR Voting. These alternative systems fundamentally change the incentive structure of elections. They allow independent, non-partisan candidates to fight and win elections based on broad, consensus-based public support, without needing the financial backing or machinery of a major political party. It empowers representatives to owe their loyalty to the people and the country, rather than to a party boss who controls their re-election prospects.
+
+Without this crucial voting reform, the Delimitation Bill is nothing more than a mechanism for bringing political freeloaders onto the taxpayer’s payroll. It guarantees more official bungalows, more subsidized staff, and more luxurious foreign tours in 5-star hotels—all billed to the public exchequer—without delivering a single ounce of additional democratic value, independent scrutiny, or accountability. Expanding the size of a broken system does not fix it; it only makes the waste more expensive.
 
 ### The Road Ahead
 
