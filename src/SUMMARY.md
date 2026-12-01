@@ -72,6 +72,7 @@
 - [The UBI Leakage Problem: Will Guaranteed Income Make Us More Dependent on Imports?](./chapters/economics/ubi/ubi-leakage-problem.md)
 - [The Closed-Loop Circular Economy: Turning Transaction Taxes into Community Payrolls](./chapters/economics/stakeholder-economy/closed-loop-circular-economy.md)
 - [The Simple Math of Printing and Burning Money](./chapters/economics/minting_and_burning.md)
+- [Paying Producers by Consensus or Paying Customers by Consensus](./chapters/economics/paying_customer_or_paying_producers.md)
 
 
 # Democracy
