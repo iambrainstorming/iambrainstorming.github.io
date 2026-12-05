@@ -34,9 +34,14 @@ If we want to see genuine women’s empowerment and give independent women a fai
 **STAR Voting** (Score Then Automatic Runoff) allows voters to score candidates (e.g., from 0 to 5). The top two scorers advance to an automatic runoff, and the candidate preferred by more voters in the final tally wins.
 
 Both systems solve the critical flaws of #ChooseOneVoting:
+
 1. **Eliminates Vote Splitting:** Voters no longer have to choose between a "lesser evil" major party candidate and their preferred independent woman. They can vote for the independent woman *and* the major party candidate without fear of splitting the vote.
+
 2. **Reduces the Power of Big Money:** Because candidates no longer need to secure a massive, polarized plurality to win, they can win by building broad, consensus-based support. This levels the playing field for independent women who may not have the money for massive attack-ad campaigns but have strong community backing.
-3. **Breaks the Party Monopoly:** By removing the "spoiler effect," these systems empower independent candidates. Women who are not daughters or wives of politicians can finally run viable campaigns, knowing that voters can support them without compromising their broader political preferences.
+
+3. **Enables Multi-Winner Proportional Representation:** By scaling these systems to multi-member constituencies through **STAR Proportional Representation (STAR-PR)**, we can dismantle the "winner-takes-all" dynamic of single-member districts. In a multi-winner setup, a constituency elects several representatives, and seats are allocated proportionally based on the voters' preferences. This ensures that no women's voice is silenced by a narrow, patriarchal majority. Even if established male candidates capture the top spots in a region, the proportional mechanics of STAR-PR guarantee that independent women and diverse grassroots voices secure their fair share of seats, ensuring the legislature truly reflects the entire electorate rather than just the loudest majority.
+
+4. **Breaks the Party Monopoly:** By removing the "spoiler effect," these systems empower independent candidates. Women who are not daughters or wives of politicians can finally run viable campaigns, knowing that voters can support them without compromising their broader political preferences.
 
 ## Conclusion
 
