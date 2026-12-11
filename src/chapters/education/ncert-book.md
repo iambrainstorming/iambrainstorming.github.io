@@ -1,5 +1,7 @@
 # Beyond Rote Learning: Why the New NCERT Science Books Outshine Private Publications (Despite a Few Flaws)
 
+Date: 11-12-2026
+
 For decades, the Indian educational landscape has been caught in a tug-of-war between the standardized NCERT textbooks and the myriad of private author publications. While private publishers have long dominated the school market, the newly revamped NCERT science books represent a significant and welcome paradigm shift. Having closely reviewed the new editions against the pedagogical guidelines I [have previously outlined in my blog](./features-of-good-books-or-curriculum.md), I am happy to say they meet about 70-80% of my expectations. 
 
 While not entirely without flaws, the new NCERT books are fundamentally better than private author books. Here is why.
@@ -23,7 +25,7 @@ Private publishers often prioritize exam-oriented content and heavy theoretical 
 
 A common counterargument to emphasizing experimentation is the lack of infrastructure. It is true that not all teachers are equipped to run experiments, and many schools lack fully functional laboratories. However, this is not an excuse to abandon experiential learning.
 
-If a school lacks a lab, or a teacher lacks the confidence to conduct a live experiment, they can utilize digital resources. Showing high-quality videos of laboratory experiments conducted by experts is a highly effective alternative. It still allows students to visualize the process, understand the methodology, and grasp the scientific temper of inquiry. 
+If a school lacks a lab, or a teacher lacks the confidence to conduct a live experiment, they can utilize digital resources. Showing [high-quality videos of laboratory experiments conducted by experts is a highly effective alternative](https://www.youtube.com/watch?v=SAL21S-zgpc). It still allows students to visualize the process, understand the methodology, and grasp the scientific temper of inquiry. 
 
 That being said, systemic changes are still required. Schools must invest in proper laboratory resources. Furthermore, teachers need to be well-equipped with training to run experiments safely and must be trained in [modern learning strategies]((./features-of-good-books-or-curriculum.md)) to facilitate these activities effectively. Pedagogy and infrastructure must go hand in hand.
 
