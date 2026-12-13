@@ -130,6 +130,7 @@
 - [The Case of Private Medical Colleges: How Competition, Collaboration, and Modular Design Can Slash Costs from Crores to Lakhs](./chapters/education/medical-education/case-of-private-medical-colleges.md)
 - [The Digital Pacifier: How Big Tech Algorithms Are Hijacking Childhood and What We Can Do About It](./chapters/health/digital-pacifier.md)
 - [Beyond Rote Learning: Why the New NCERT Science Books Outshine Private Publications (Despite a Few Flaws)](./chapters/education/ncert-book.md)
+- [The 3-Hour School Day: Why Science, Not Clock-Watching, Should Dictate Education in India](./chapters/education/three-hours-classroom.md)
 
 # Algorithm
 
