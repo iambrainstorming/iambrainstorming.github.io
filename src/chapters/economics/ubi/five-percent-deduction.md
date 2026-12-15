@@ -59,3 +59,8 @@ While traditional economic models point to administrative nightmares, food infla
 The "5% universal cut and redistribute" model is more than just a tax policy; it is a structural reset of the Indian economy. By leveraging India's digital infrastructure to automate the process, relying on market price signals to scale agricultural production, and democratizing capital to fuel grassroots investment, the traditional roadblocks are effectively neutralized. 
 
 By shifting money to those with a high marginal propensity to consume, we drastically increase the velocity of money. In an economy currently sitting on a surplus of production and a deficit of demand, this targeted injection of purchasing power is exactly what is needed to unlock idle capacity, create millions of jobs, and double India's GDP in just three years.
+
+
+### Check What You Have Learned
+
+[Play the Quiz](https://bluenostr.vercel.app/quiz/npub14jnrcjs9x5j5lv5cyr44hddv263ylp0zunqck5yvg6k77gd2xcuq6m4253/five-percent-reset)
