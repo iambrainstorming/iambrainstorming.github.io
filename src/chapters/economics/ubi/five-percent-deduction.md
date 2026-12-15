@@ -17,8 +17,7 @@ The premise begins with a simple calculation. India’s per capita income is rou
 
 The proposal suggests cutting 5% from everyone’s income and redistributing that exact ₹10,000 back to every individual. For the average Indian earning exactly ₹2 lakh, this causes **zero net change in purchasing power**. They pay ₹10,000 in the 5% deduction, but receive ₹10,000 in UBI. Their net tax burden is zero. 
 
-Children are included in the per capita count for the UBI payout, but because they do not earn an income, they do not pay the 5% tax. Assuming children make up roughly 20% of the population, a family receives the UBI share for their children without paying the 5% deduction on their behalf. This effectively boosts a household's net UBI payout by 20%, instantly putting significant, unencumbered cash into the hands of the middle and lower classes.
-
+Approximately 30% of the population consists of children. Although children are included in the per capita calculation, they do not receive UBI. However, their share is included in the 5% income deduction. As a result, the entire UBI pool is distributed among adults, increasing the per-person payout by approximately 30% compared with an equal distribution across the entire population.
 
 [The Simple Math of Printing and Burning Money](../minting_and_burning.md)
 
