@@ -1,5 +1,7 @@
 # The 5% Reset: How a Universal Micro-Tax and UBI Can Double India’s GDP in 3 Years
 
+Date: 15-12-2026
+
 India’s economy is currently navigating a fascinating paradox. On one hand, we see robust macroeconomic indicators and massive infrastructure pushes. On the other, micro-level data reveals sluggish rural demand, soft volume growth in fast-moving consumer goods (FMCG), and factories running below full capacity. We are sitting on a production surplus, yet consumer demand remains tepid. 
 
 **What if the government implemented a universal 5% monthly income deduction, redistributing the proceeds equally to every citizen as a Universal Basic Income (UBI)?** 
@@ -23,7 +25,9 @@ Children are included in the per capita count for the UBI payout, but because th
 ### The Velocity Multiplier and the Rule of 70
 This brings us to the **Quantity Theory of Money**, expressed as the equation **MV = PY** (Money Supply × Velocity = Price Level × Real Output). 
 
-Because the redistributed money lands in the hands of families who spend it immediately on daily needs and local services, the velocity of money (V) could theoretically rise up to 4 times. If velocity quadruples, it acts as a massive multiplier on economic transactions. According to the [**Rule of 70**](https://www.youtube.com/watch?v=YYSW8CaA-0w), if an economy can sustain a nominal growth rate of 20%, its GDP will double in roughly 3.5 years (70 ÷ 20 = 3.5). By artificially boosting the velocity of money, this policy aims to accelerate growth from a baseline 5% to a staggering 20%.
+Because the redistributed money lands in the hands of families who spend it immediately on daily needs and local services, the velocity of money (V) could theoretically rise up to 4 times. If velocity quadruples, it acts as a massive multiplier on economic transactions. 
+
+According to the [**Rule of 70**](https://www.youtube.com/watch?v=YYSW8CaA-0w), if an economy can sustain a nominal growth rate of 20%, its GDP will double in roughly 3.5 years (70 ÷ 20 = 3.5). By artificially boosting the velocity of money, this policy aims to accelerate growth from a baseline 5% to a staggering 20%.
 
 ### The Inflation Mirage: Why the Output Gap Matters
 The most common critique of injecting massive demand into an economy is inflation. If everyone suddenly has more cash to spend, won't prices just skyrocket? 
