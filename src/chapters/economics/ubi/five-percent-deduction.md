@@ -55,10 +55,18 @@ While traditional economic models point to administrative nightmares, food infla
 
 [The Closed-Loop Circular Economy: Turning Transaction Taxes into Community Payrolls](../stakeholder-economy/closed-loop-circular-economy.md)
 
+
+### More Than 5 Percent
+
+A 5% deduction is the starting point. The monthly UBI may be quite low with only a 5% deduction. One could even experiment with deductions of up to 20%, while accounting for other variables such as investment in businesses and increased production.
+
 ### Conclusion
 The "5% universal cut and redistribute" model is more than just a tax policy; it is a structural reset of the Indian economy. By leveraging India's digital infrastructure to automate the process, relying on market price signals to scale agricultural production, and democratizing capital to fuel grassroots investment, the traditional roadblocks are effectively neutralized. 
 
 By shifting money to those with a high marginal propensity to consume, we drastically increase the velocity of money. In an economy currently sitting on a surplus of production and a deficit of demand, this targeted injection of purchasing power is exactly what is needed to unlock idle capacity, create millions of jobs, and double India's GDP in just three years.
+
+
+
 
 
 ### Check What You Have Learned
