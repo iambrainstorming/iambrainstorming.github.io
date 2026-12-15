@@ -41,14 +41,17 @@ While traditional economic models point to administrative nightmares, food infla
 
 #### 1. The Administrative Roadblock: Solved by Digital Public Infrastructure
 *The Critique:* Collecting 5% from hundreds of millions of informal workers and distributing UBI requires a massive, corruptible bureaucracy.
+
 *The Mitigation:* India no longer needs a massive bureaucracy; it has a **robust, world-class digital banking and identity system**. Through the integration of Aadhaar, Jan Dhan bank accounts, and UPI, the 5% cut can be fully automated. Algorithms and smart software can deduct the 5% at the point of transaction or via automated micro-deductions, instantly crediting the UBI to the citizen's account. This creates a **zero-bureaucracy, zero-middlemen system**, eliminating the leakage and administrative costs that historically doomed welfare schemes.
 
 #### 2. The Food Inflation Roadblock: Solved by Market Price Signals
 *The Critique:* A sudden surge in demand will hit agricultural bottlenecks, causing severe food inflation that erodes the UBI's value.
+
 *The Mitigation:* Yes, food prices may rise in the first year. But in a dynamic economy, **higher prices are a powerful signal that makes food production highly profitable**. India has no shortage of farmers or arable land. When farming becomes highly lucrative due to increased demand and better prices, agricultural production will naturally and rapidly scale up to meet it. Supply will catch up to demand, stabilizing prices while permanently modernizing and enriching the agricultural sector.
 
 #### 3. The Investment Roadblock: Solved by Democratizing Capital
 *The Critique:* Taking 5% from the wealthy and corporations will starve the economy of investment capital needed to sustain 20% growth.
+
 *The Mitigation:* This model shifts the paradigm from "trickle-down" to "bubble-up" economics. Instead of relying on a few wealthy "capital hoarders" to dictate where investment goes, this policy **creates millions of common citizens as micro-investors**. When the bottom 70% of the population has disposable income, they don't just consume; they save, invest, and start businesses. It will spark a wave of grassroots entrepreneurship. Furthermore, it encourages companies to evolve into **cooperative models**, where employees and local communities hold stakes and act as investors, rather than leaving all power and profit in the hands of a few distant shareholders. This democratizes wealth creation and ensures investment is aligned with actual consumer needs.
 
 [The Closed-Loop Circular Economy: Turning Transaction Taxes into Community Payrolls](../stakeholder-economy/closed-loop-circular-economy.md)
