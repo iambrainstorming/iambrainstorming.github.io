@@ -73,6 +73,7 @@
 - [The Closed-Loop Circular Economy: Turning Transaction Taxes into Community Payrolls](./chapters/economics/stakeholder-economy/closed-loop-circular-economy.md)
 - [The Simple Math of Printing and Burning Money](./chapters/economics/minting_and_burning.md)
 - [Paying Producers by Consensus or Paying Customers by Consensus](./chapters/economics/paying_customer_or_paying_producers.md)
+- [The 5% Reset: How a Universal Micro-Tax and UBI Can Double India’s GDP in 3 Years](./chapters/economics/ubi/five-percent-deduction.md)
 
 
 # Democracy
