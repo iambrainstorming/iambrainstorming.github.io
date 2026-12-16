@@ -117,6 +117,7 @@
 # Education
 
 - [Features of good books or curriculum](./chapters/education/features-of-good-books-or-curriculum.md)
+- [From Recall to Creation: How to Design Questions That Spark Critical Thinking](./chapters/education/designing-questions/best-practices-questions.md)
 - [Smartphones: An Evil Device Stealing Children's Childhood](./chapters/philosophy/smartphones-evil-device.md)
 - [Curriculum Recommendation](./chapters/education/books-recommendation.md)
 - [Beyond the Numbers: The Complexities of Assessment](./chapters/education/beyond_numbers.md)
