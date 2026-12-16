@@ -74,8 +74,8 @@ Think of it as a "ladder of thinking." Students must generally master the lower 
 *   **Example Question:** *"A student claims that boiling water is a chemical change. Evaluate this claim. Is it correct? Justify your answer with scientific evidence."*
 
 #### 6. Creating (The Pinnacle)
-*   **Definition:** Putting elements together to form a coherent or functional whole; reorganizing elements into a new pattern or structure. *(Note: In the previous article, this was framed as "Experimental" because designing an experiment is a classic way to demonstrate this level).*
-*   **Goal:** Can the student generate new ideas, products, or ways of viewing things?
+*   **Definition:** Putting elements together to form a coherent or functional whole; reorganizing elements into a new pattern or structure. 
+*   **Goal:** Can the student generate new ideas, design experiments, products, or ways of viewing things?
 *   **Action Verbs:** Design, construct, formulate, propose, invent, develop, hypothesize.
 *   **Example Question:** *"Design a simple, safe experiment using household items to demonstrate the process of condensation to a 3rd-grade student."*
 
