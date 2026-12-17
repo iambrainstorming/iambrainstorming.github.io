@@ -2,9 +2,11 @@
 
 Date: 11-12-2026
 
-For decades, the Indian educational landscape has been caught in a tug-of-war between the standardized NCERT textbooks and the myriad of private author publications. While private publishers have long dominated the school market, the newly revamped NCERT science books represent a significant and welcome paradigm shift. Having closely reviewed the new editions against the pedagogical guidelines I [have previously outlined in my blog](./features-of-good-books-or-curriculum.md), I am happy to say they meet about 70-80% of my expectations. 
+For decades, the Indian educational landscape has been caught in a tug-of-war between the standardized NCERT textbooks and the myriad of private author publications. While private publishers have long dominated the school market, the newly revamped NCERT science books represent a significant and welcome paradigm shift. Having closely reviewed a chapter the new editions against the pedagogical guidelines I [have previously outlined in my blog](./features-of-good-books-or-curriculum.md), I am happy to say they meet about 70-80% of my expectations. 
 
-While not entirely without flaws, the new NCERT books are fundamentally better than private author books. Here is why.
+> [This is a review of a single chapter](https://odysee.com/@silicology:5/curiosity-book-matter:2). Many other books—for example, the Class 11 and Class 12 books rewritten in 2022 as part of the rationalization exercise—still haven't come close to meeting the quality standards.
+
+While not entirely without flaws, this new NCERT book are fundamentally better than private author books. Here is why.
 
 ### The Triumph of Experiential Learning
 
