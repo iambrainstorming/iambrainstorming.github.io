@@ -2,7 +2,7 @@
 
 # Democracy and supply chain
 
-- [SmartPushti](./chapters/wellness/smartpushti-intro.md)
+<!--- [SmartPushti](./chapters/wellness/smartpushti-intro.md)-->
 
 - [Manifesto: What would we gain from eliminating the national fiat currency?](./chapters/what-would-we-gain-from-eliminating-national-fiat-currency.md)
   - [Price discovery of decentralized supply chain](./chapters/what-if-crypto-token-prices-are-discovered-through-consensus-rather-than-demand-and-supply.md)
@@ -218,6 +218,7 @@
 # Biology
 - [Complicatedness of Sexuality](./chapters/complicatedness-of-sexuality.md)
 - [Sex Redefined: The Idea of 2 Sexes Is Overly Simplistic](./chapters/sex-redefined-the-idea-of-2-sexes-is-overly-simplistic.md)
+- [Why Did Complex Species Evolve?](./chapters/science/evolution/evolution_with_no_goal.md)
 
 # Parenting
 - [Baby Parenting](./chapters/parenting/baby_parenting.md)
