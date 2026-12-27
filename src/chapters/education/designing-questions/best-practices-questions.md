@@ -121,3 +121,7 @@ To see how one topic scales in complexity, look at how questions evolve using Bl
 | **5. Evaluating** | Judge & justify | *Assess the claim: "Deforestation has no significant impact on the local water cycle." Defend or refute this with evidence.* |
 | **6. Creating** | Generate new ideas | *Design a model or propose a community initiative to conserve water in an urban environment, explicitly mapping your solution to stages of the water cycle.* |
 | **7. Philosophy** | Question assumptions & ethics | *Reflect on the ethical implications of human control over the water cycle. Does 'managing' water resources make us stewards or conquerors of nature? Defend your philosophical stance.* |
+
+## More examples
+
+[Hydrogen](https://bluenostr.vercel.app/quiz/npub14jnrcjs9x5j5lv5cyr44hddv263ylp0zunqck5yvg6k77gd2xcuq6m4253/hydrogen)
