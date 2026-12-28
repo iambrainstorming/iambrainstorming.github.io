@@ -1,5 +1,7 @@
 # The Limits of Cash: What UBI Can and Cannot Solve
 
+Date: 28-12-2026
+
 Universal Basic Income (UBI) is frequently framed in extremes: either as a utopian cure for all societal ills or as a fiscally irresponsible driver of laziness and inflation. The empirical reality, drawn from decades of global pilots and randomized controlled trials, is far more nuanced. UBI is best understood not as a panacea, but as a **foundational financial floor**. Its effectiveness is highly context-dependent, and it must be paired with targeted, supply-side public investments to achieve meaningful, long-term societal progress.
 
 Below is an evidence-based expansion of your points, along with critical dimensions often missed in the UBI debate, outlining clearly what UBI can and cannot solve.
@@ -26,7 +28,7 @@ The impact of UBI on crime is not universal; it depends entirely on the baseline
 - **Developed Contexts (Finland):** Conversely, Finland’s nationwide two-year randomized controlled trial showed **zero significant effect** on crime perpetration or victimization. In a country with an already robust social safety net, low extreme poverty, and strong public services, marginal cash transfers do not alter criminal behavior. 
 - **The Nuance:** UBI can reduce poverty-driven property crime in developing nations, but it is not a substitute for justice system reform, community policing, or addressing the root psychological and social drivers of violent crime.
 
-## 3. Fertility Rates: The Need for Complementary Policies
+## Fertility Rates: The Need for Complementary Policies
 - **The Evidence:** Research on cash transfers and fertility is mixed. Some studies (like those on Alaska’s Permanent Fund) suggest unconditional cash can slightly increase fertility or reduce birth spacing by lowering the immediate financial barrier to childbearing. 
 - **The Nuance:** UBI alone is a blunt instrument for demographic management. The most robust, evidence-based drivers of sustainable fertility decline are **female education, workforce participation, and access to modern contraceptives**. If a country like India implements UBI, it *must* be aggressively paired with investments in girls' secondary education and reproductive healthcare. Relying on coercive population controls (like strict "one-child" mandates) has historically led to severe human rights abuses and skewed sex ratios. Empowering women economically and educationally naturally stabilizes fertility rates without the need for coercion.
 
