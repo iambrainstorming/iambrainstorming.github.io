@@ -74,6 +74,7 @@
 - [The Simple Math of Printing and Burning Money](./chapters/economics/minting_and_burning.md)
 - [Paying Producers by Consensus or Paying Customers by Consensus](./chapters/economics/paying_customer_or_paying_producers.md)
 - [The 5% Reset: How a Universal Micro-Tax and UBI Can Double India’s GDP in 3 Years](./chapters/economics/ubi/five-percent-deduction.md)
+- [The Limits of Cash: What UBI Can and Cannot Solve](./chapters/economics/ubi/what-ubi-can-and-cannot-solve.md)
 
 
 # Democracy
