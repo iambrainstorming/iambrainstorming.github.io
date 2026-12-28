@@ -129,4 +129,10 @@ To see how one topic scales in complexity, look at how questions evolve using Bl
 
 ## Template To Use
 
-[Toml Template to Use in BlueNostr Quiz](newtons-laws-template.toml)
+Typst templates are better for PDF generation.
+
+[Toml Typst Rendering](https://bluenostr.vercel.app/typst-quiz/npub14jnrcjs9x5j5lv5cyr44hddv263ylp0zunqck5yvg6k77gd2xcuq6m4253/newtons-laws)
+
+[Toml Typst Template to Use in BlueNostr Quiz](newtons-laws-template-typst.toml)
+
+[Toml Markdown Template to Use in BlueNostr Quiz](newtons-laws-template.toml)
