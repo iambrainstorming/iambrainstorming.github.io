@@ -36,20 +36,20 @@ The impact of UBI on crime is not universal; it depends entirely on the baseline
 - **Developing Countries:** UBI and conditional cash transfers consistently increase school attendance in low- and middle-income countries. By providing a financial cushion, families no longer need to rely on child labor for survival, making school attendance viable.
 - **Developed Countries:** In nations with near-universal mandatory schooling, UBI has little to no marginal impact on overall attendance rates. It may reduce chronic absenteeism linked to poverty (e.g., lacking winter coats or transportation), but it does not move the macro-level attendance needle.
 
-### Labor Market Dynamics (The "Laziness" Myth)
+## Labor Market Dynamics (The "Laziness" Myth)
 Critics often argue UBI will cause mass workforce exit. The evidence overwhelmingly refutes this. 
 - The OpenResearch trial found that recipients worked only about 1–2 hours less per week, primarily using that time for caregiving, health recovery, or searching for better-matched employment. 
 - Primary earners rarely reduce work hours. Slight reductions are concentrated among secondary earners, new mothers, students, and those with chronic health issues—groups society generally agrees *should* have the flexibility to step back from the labor market temporarily.
 
-### Health and Well-being (UBI’s Strongest Win)
+## Health and Well-being (UBI’s Strongest Win)
 If there is one area where UBI consistently delivers transformative results across all contexts, it is health. 
 - The Finnish experiment documented significant reductions in psychiatric drug use, stress, and primary care visits for mental health issues among recipients. 
 - Financial security directly lowers cortisol levels, improves dietary choices, and allows individuals to manage chronic conditions proactively rather than in emergency rooms.
 
-### The Inflation and Housing Caveat
+## The Inflation and Housing Caveat
 A major blind spot in UBI advocacy is **rent capture**. If a government distributes \$1,000/month to every citizen but fails to increase housing supply, landlords in tight markets will simply raise rents by \$1,000, neutralizing the transfer. UBI must be paired with aggressive housing supply-side reforms (e.g., zoning reform, public housing investment) to prevent the subsidy from being captured by asset owners.
 
-### Gender Empowerment vs. Traditional Roles
+## Gender Empowerment vs. Traditional Roles
 When cash transfers are directed to women, evidence shows a decrease in domestic violence and an increase in household bargaining power (as seen in trials in Kenya and India). However, policymakers must be careful: if UBI is not paired with affordable childcare, it may inadvertently incentivize women to exit the formal workforce and absorb more unpaid domestic labor, reinforcing traditional gender roles.
 
 ---
