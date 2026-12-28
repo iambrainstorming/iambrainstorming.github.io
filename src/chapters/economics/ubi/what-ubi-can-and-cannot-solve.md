@@ -36,12 +36,6 @@ The impact of UBI on crime is not universal; it depends entirely on the baseline
 - **Developing Countries:** UBI and conditional cash transfers consistently increase school attendance in low- and middle-income countries. By providing a financial cushion, families no longer need to rely on child labor for survival, making school attendance viable.
 - **Developed Countries:** In nations with near-universal mandatory schooling, UBI has little to no marginal impact on overall attendance rates. It may reduce chronic absenteeism linked to poverty (e.g., lacking winter coats or transportation), but it does not move the macro-level attendance needle.
 
----
-
-## Critical Points Missing from the Debate
-
-To have a complete picture, any analysis of UBI must also address the following evidence-backed dimensions:
-
 ### Labor Market Dynamics (The "Laziness" Myth)
 Critics often argue UBI will cause mass workforce exit. The evidence overwhelmingly refutes this. 
 - The OpenResearch trial found that recipients worked only about 1–2 hours less per week, primarily using that time for caregiving, health recovery, or searching for better-matched employment. 
