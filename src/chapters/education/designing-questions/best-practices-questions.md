@@ -124,7 +124,7 @@ To see how one topic scales in complexity, look at how questions evolve using Bl
 
 ## More examples
 
-[Hydrogen](https://bluenostr.vercel.app/quiz/npub14jnrcjs9x5j5lv5cyr44hddv263ylp0zunqck5yvg6k77gd2xcuq6m4253/hydrogen)
+[Hydrogen](https://bluenostr.vercel.app/typst-quiz/npub14jnrcjs9x5j5lv5cyr44hddv263ylp0zunqck5yvg6k77gd2xcuq6m4253/hydrogen)
 
 
 ## Template To Use
