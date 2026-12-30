@@ -52,7 +52,7 @@ Implementing such a radical shift requires more than just textbook changes; it d
 
 -   **Direct Democracy & Teal Organizations:** Empower teachers, parents, and students to participate in curriculum decisions through decentralized platforms.
 
-[A Design and Algorithm for Direct Participatory Democracy: Open Voting, Negative Score Systems, and Decentralized Local Governance](../../democracy/direct-democracy/direct-participatory-democracy.md)
+[A Design and Algorithm for Direct Participatory Democracy: Open Score Voting, and Decentralized Local Governance](../../democracy/direct-democracy/direct-participatory-democracy.md)
 
 -   **Open Source Tools:** Utilize **open-source licensing** for curriculum development, examination systems, and teacher training materials. Platforms like **Nostr**, **Blockchain**, **Linux** can ensure transparency and collaborative improvement. Use open source tools like **ArtCraft** and **Nostr** to generate and share content. 
 

@@ -2,11 +2,11 @@
 description: "Why are some schools very well maintained while others are in terrible condition in India? What's the reason, despite being under the same government with similar funding?"
 og_image:    "https://iambrainstorming.github.io/images/smc.jpg"
 og_type:     "article"
-og_title:    "A Design and Algorithm for Direct Participatory Democracy: Open Voting, Negative Score Systems, and Decentralized Local Governance"
+og_title:    "A Design and Algorithm for Direct Participatory Democracy: Open Voting, Score Systems, and Decentralized Local Governance"
 twitter_card: "Why are some schools very well maintained while others are in terrible condition in India? What's the reason, despite being under the same government with similar funding?"
 ---
 
-# A Design and Algorithm for Direct Participatory Democracy: Open Voting, Negative Score Systems, and Decentralized Local Governance
+# A Design and Algorithm for Direct Participatory Democracy: Open Score Voting, and Decentralized Local Governance
 
 
 Same Government, Similar Funding—Why Do Some Schools Thrive While Others Don't?
@@ -287,7 +287,7 @@ In Nostr-based voting, voters, or all community members, have more power because
 Nostr can remain the coordination and reputation layer, enabling flexible governance structures that can [evolve and adapt to community needs](https://iambrainstorming.github.io/coding_blog/blockchain/offchain-vs-onchain-goverance.html), much like [a teal organization](../../philosophy/teal-foss.md).
 
 
-## The Pragmatic Case for Open Voting and Multi-Winner Negative Score Voting
+## The Pragmatic Case for Open Voting and Multi-Winner Score Voting
 
 ### 1. We Design Systems for Reality, Not for Gunpoint Scenarios
 
@@ -307,15 +307,13 @@ Open voting provides three critical advantages that secret ballots cannot:
 - **Social Accountability:** In a close-knit school community, knowing that your vote is visible encourages thoughtful participation. It is the same principle that makes StackOverflow and Wikipedia work — when contributions are attributed and visible, quality rises. Parents are more likely to vote based on merit when they know their reasoning can be discussed openly.
 - **Simplicity and Trust:** Secret ballot systems require complex cryptographic machinery (ZK proofs, mix-nets, coordinators) that introduces new attack surfaces and confuses non-technical users. Open voting is intuitive. A parent can see their vote, understand how it was counted, and trust the process without needing to understand elliptic curve cryptography.
 
-### 3. Multi-Winner Negative Score Voting Breaks the Economics of Vote Buying
+### 3. Multi-Winner Score Voting Breaks the Economics of Vote Buying
 
 This is perhaps the most powerful, underappreciated feature of the proposed model. In traditional voting systems, vote buying is straightforward: a corrupt actor pays a voter to vote for Candidate A, and verifies compliance by looking at the screen.
 
-**Negative score voting makes this economically and practically absurd.**
+**Score voting makes this economically and practically absurd.**
 
-In a system where voters can *deduct* points from candidates they disapprove of, the dynamics of vote buying collapse:
-
-- **Asymmetric Verification:** A vote buyer wants to *add* value to their preferred candidate. But in a negative scoring system, the buyer would have to pay someone *not* to downvote their candidate, or to downvote an opponent. The voter can easily take the money and downvote the buyer's own candidate instead.
+- **Asymmetric Verification:** Asymmetric Verification: A vote buyer wants to add value to their preferred candidate. In a scoring system, the buyer pays someone to upvote their candidate. However, the voter can easily take the money and downvote the buyer's preferred candidate instead — or simply not vote at all — since the buyer cannot verify how the voter actually voted.
 - **The Sabotage Risk:** If a goon pays a voter to downvote Opponent B, the voter can pocket the money and downvote the goon's candidate instead. The goon cannot distinguish between a genuine vote and a sabotaged one without monitoring every voter's screen in real time — which is logistically impossible at scale.
 - **Mathematical Dilution:** In a multi-winner system with a broad electorate, a few bought negative votes are mathematically drowned out by the community's organic scoring. The return on investment for vote buying becomes terrible. The corrupt actor would have to buy hundreds of votes to shift the outcome, which is expensive, logistically complex, and highly visible.
 
@@ -328,7 +326,7 @@ No system in the world is perfectly secure. Every governance model — from pape
 The proposed model dramatically shifts the cost-benefit analysis for corrupt actors:
 
 - **Before:** A corrupt headmaster or local leader could quietly manipulate paper records, intimidate voters verbally, or misappropriate funds with no audit trail. Cheating was easy, invisible, and low-risk.
-- **After:** Every transaction is cryptographically signed, publicly visible, and permanently recorded. To manipulate the outcome, a corrupt actor must either compromise a parent's private key (a physical crime), coordinate a mass vote-buying campaign (economically irrational under multiwinner and negative score voting), or collude with a majority of the community's trusted relays (socially explosive and easily detected).
+- **After:** Every transaction is cryptographically signed, publicly visible, and permanently recorded. To manipulate the outcome, a corrupt actor must either compromise a parent's private key (a physical crime), coordinate a mass vote-buying campaign (economically irrational under multiwinner and score voting), or collude with a majority of the community's trusted relays (socially explosive and easily detected).
 
 We are not claiming the system is invulnerable. We are claiming it raises the cost of corruption so high that **honest governance becomes the path of least resistance**. That is a massive, measurable improvement over the status quo.
 
@@ -342,7 +340,7 @@ The goal of this pilot project is not to build an academic utopia that exists on
 
 - Accepting open voting because transparency and simplicity matter more than theoretical coercion resistance.
 - Accepting that gunpoint scenarios are out of scope because no system can solve physical violence.
-- Accepting that negative score voting is a better deterrent to corruption than complex ZK privacy layers.
+- Accepting that score voting is a better deterrent to corruption than complex ZK privacy layers.
 
 These are not compromises born of ignorance. They are **deliberate engineering decisions** based on the reality of the deployment environment.
 
@@ -352,7 +350,7 @@ These are not compromises born of ignorance. They are **deliberate engineering d
 
 **We do not need a perfect system. We need a system that makes corruption visibly, audibly, and economically painful.** 
 
-Open voting with multi-winner negative score scoring, backed by cryptographic signatures and decentralized relays, achieves exactly that. It turns the SMC from a rubber-stamp committee into a transparent, community-driven governance body where the cost of dishonesty is higher than the cost of honesty.
+Open voting with multi-winner score scoring, backed by cryptographic signatures and decentralized relays, achieves exactly that. It turns the SMC from a rubber-stamp committee into a transparent, community-driven governance body where the cost of dishonesty is higher than the cost of honesty.
 
 That is the goal. And it is achievable.
 

@@ -38,7 +38,7 @@
   - [The Surveillance State by Design: Why Governments Must Confront Phone Manufacturers, Not Just Google](./chapters/capitalism/google_monopoly_and_phone_manufacturer.md)
   - [Your Brain Isn’t Guilty: The Argument for Eliminating Jails](./chapters/democracy/judiciary/eliminating_jail.md)
   - [New Cockroach Janta Party (CJP) Manifesto](./chapters/democracy/new-cockroach-janta-party-manifesto.md)
-  - [A Design and Algorithm for Direct Participatory Democracy: Open Voting, Negative Score Systems, and Decentralized Local Governance](./chapters/democracy/direct-democracy/direct-participatory-democracy.md)
+  - [A Design and Algorithm for Direct Participatory Democracy: Open Score Voting, and Decentralized Local Governance](./chapters/democracy/direct-democracy/direct-participatory-democracy.md)
 
 
 
