@@ -54,7 +54,7 @@ Implementing such a radical shift requires more than just textbook changes; it d
 
 [A Design and Algorithm for Direct Participatory Democracy: Open Score Voting, and Decentralized Local Governance](../../democracy/direct-democracy/direct-participatory-democracy.md)
 
--   **Open Source Tools:** Utilize **open-source licensing** for curriculum development, examination systems, and teacher training materials. Platforms like **Nostr**, **Blockchain**, **Linux** can ensure transparency and collaborative improvement. Use open source tools like **ArtCraft** and **Nostr** to generate and share content. 
+-   **Open Source Tools:** Utilize **open-source licensing** for curriculum development, examination systems, and teacher training materials. Platforms like **Nostr**, **Blockchain**, **Linux** can ensure transparency and collaborative improvement. Use open source tools like [**ArtCraft**](https://getartcraft.com/) and [**Nostr**](https://nostr.org/) to generate and share content. 
 
  [Open Source or Free Software or FOSS Philosophy](../../programming/foss_philosophy.md)
 
