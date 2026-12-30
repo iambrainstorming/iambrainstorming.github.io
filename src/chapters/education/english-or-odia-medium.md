@@ -1,15 +1,10 @@
 ---
-description: "Let’s make books and learning materials multilingual. Every paragraph in every textbook should be written in both English and Odia."
-og_image:    "https://iambrainstorming.github.io/images/english-or-odia-medium.png"
 og_type:     "article"
-og_title:    "English Medium or Odia Medium: A False Choice"
-twitter_card: "Let’s make books and learning materials multilingual. Every paragraph in every textbook should be written in both English and Odia."
+og_title:    "English Medium or Odia Medium"
 ---
 
 
-# English Medium or Odia Medium: A False Choice
-
-![english-or-odia-medium](../../images/english-or-odia-medium.png)
+# English Medium or Odia Medium
 
 One of the biggest questions in Indian education is why many middle-class parents choose private schools over government schools. Whenever you ask them, the answers are usually the same:
 
@@ -28,29 +23,12 @@ Neither a fully English-medium system nor a fully Odia-medium system is ideal.
 
 **On the other hand, teaching everything only in Odia creates another problem. English is the language of higher education, science, technology, business, and global communication. Students who are not comfortable with English may face unnecessary barriers later in life. A completely Odia-medium approach limits students’ ability to communicate and compete globally, since English remains the dominant international language.**
 
-The solution is simple.
 
-**Let’s make books and learning materials multilingual.**
+One solution would be converting the content into multiple languages. Although advances in AI have made this easier, it still requires a lot of resources to create multilingual content, and the learning gains are not substantial. AI does not solve the human review problem, which still consumes a lot of time; additionally, AI lacks human judgment and can hallucinate.
 
-Every paragraph in every textbook should be written in both English and Odia.
+The solution is to [create learner-friendly, interactive content in English so that students with limited English skills can still learn from it](./designing-questions/best-practices-questions.md). It should also be accessible to less-educated parents, while supporting teacher training and student learning. Such content can train teachers in very little time, allowing us to transition our schools to English-medium.
 
-Students first understand the concept in Odia and immediately see the same explanation in English. As they continue learning, they naturally become comfortable with both languages without sacrificing understanding.
 
-Parents would no longer have to choose between English or Odia medium, as they could utilize the benefits of both worlds.
-
-### This Is Easier Than Ever
-
-Until recently, preparing textbooks in two languages required enormous effort.
-
-Today, AI has become remarkably good at translation. Human review is still necessary, but creating textbooks with every paragraph written in both English and Odia is now practical and affordable.
-
-This makes it possible to improve government school education without dramatically increasing costs.
-
-### Teachers Do Not Need Extensive Retraining
-
-Another advantage is that teachers do not need special training to adopt this approach.
-
-Since every lesson is already written in both English and Odia, teachers can explain concepts naturally while gradually helping students become familiar with English. The transition becomes smooth for both teachers and students.
 
 ### Why Parents Still Choose Private Schools
 
@@ -104,10 +82,4 @@ Education should be one of the greatest engines of social mobility. A child born
 
 ## Conclusion
 
-The debate should not be "English medium or Odia medium."
-
-The real question is how children can understand every lesson while also becoming confident in English.
-
-Writing every paragraph in both English and Odia gives students the opportunity to understand deeply without falling behind in English.
-
-Combined with clean schools, better infrastructure, and good teaching, this can make government schools a place where parents choose to send their children—not because they have no alternative, but because they offer the best education.
+Successfully transitioning to English-medium education requires a strategic hybrid approach rather than an all-or-nothing mandate. We must standardize our core curriculum content in English to ensure consistency and global readiness, while delivering the actual classroom instruction in a mixed language to guarantee deep comprehension. This model maximizes educational impact while minimizing the heavy resource burden of full translation. By utilizing interactive, learner-friendly English materials, students gain essential exposure to the language, while teachers leverage the local tongue to clarify complex concepts and help less-educated parents navigate the curriculum.

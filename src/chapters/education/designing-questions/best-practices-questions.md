@@ -29,6 +29,15 @@ Step 1: Section-Level Interleaving. Generate interleaved practice questions imme
 
 Step 2: Cumulative Assessment. Conclude the module with a comprehensive final test. This assessment must feature integrative, higher-order questions that require students to synthesize and apply concepts across all previously covered sections.
 
+Young children and students new to a subject struggle to make sense of what those words say. This is why (children's) books should not be loaded with theory, however clearly it is explained. Keep each stretch of teaching or theory short — ten to thirty lines carrying a single idea — and follow it with an interactive question that asks the student to solve it using what they have just read. The prompt is a diagnostic, not a checkpoint: its job is to surface specific misunderstandings, help the concept stick in the student's memory, and improve their overall understanding. Additionally, the material should respond to incorrect answers by re-teaching that idea.
+
+A well-designed curriculum works for less-educated parents and covers both teacher training and student learning.
+
+## Why Interactive Content? The Case for Participation Over Consumption
+
+I used active-learning-based interactive content in which users must click to reveal the answer. Either the teacher asks the children to write down their answers—if the children do not have a computer or mobile device—and then clicks to reveal, or the students click themselves. Distractors are randomized on every refresh to reduce cue-dependent forgetting.
+
+Research broadly supports the claim that interactive content outperforms static content on engagement, though the strength of the evidence varies sharply by domain. In education the effect is well established: Chi and Wylie's ICAP framework (2014) predicts a hierarchy in which [interactive engagement beats constructive, active, and passive engagement](https://www.tandfonline.com/doi/abs/10.1080/00461520.2014.965823), and [Freeman et al.'s meta-analysis of 225 STEM studies (PNAS, 2014) found active learning raised exam performance by roughly half a standard deviation while substantially reducing failure rates relative to lecture](https://www.pnas.org/doi/abs/10.1073/pnas.1319030111).
 
 ---
 
