@@ -41,11 +41,6 @@ Government school teachers generally receive much higher salaries, yet many pare
 Although learning quality is similar in private and government schools, parents still prefer private schools **because** they want English medium education.
 
 
-### From Spectator to Participant: Leveraging Multilingualism to Boost English Learning at Home
-
-We have already achieved 80% literacy rates, but these metrics reflect proficiency in regional languages, not English. The reality is that low levels of English language use at home diminish parental support. This often relegates parents to the role of grade monitors rather than active learning mentors when children attend English medium schools. Introducing **multilingual content** is a strategic solution that equips parents with the necessary tools and confidence to become truly active participants in their child's learning journey.
-
-
 ## 2. Hygiene and Cleanliness Matter
 
 The second major reason parents avoid government schools is poor hygiene and infrastructure.
